@@ -11,7 +11,6 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
 ```text
 /
   app/
-    api/quote/route.ts
     components/
       BeforeAfterSlider.tsx
       MotionSection.tsx
@@ -43,19 +42,11 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
 - Contact section with Google Maps embed, click-to-call, email, and Instagram placeholder.
 - SEO metadata in `app/layout.tsx`.
 
-## Quote Email
+## Static Deployment
 
-Quote submissions post to `app/api/quote/route.ts`.
+The project is configured for a static Next.js export. Run `npm run build` to generate deployable files in `out/`, which can be hosted on any static file host or opened directly from `out/index.html` for local preview.
 
-Email delivery uses Resend. Copy `.env.example` to `.env.local` and set:
-
-```text
-RESEND_API_KEY=
-QUOTE_TO_EMAIL=mcwrapspdx@gmail.com
-QUOTE_FROM_EMAIL=Magic City Wraps <quotes@yourdomain.com>
-```
-
-Without `RESEND_API_KEY`, the form validates but returns a configuration message instead of sending email.
+The quote form opens the visitor's default email app with a prefilled request addressed to `mcwrapspdx@gmail.com`; no server-side environment variables or API routes are required.
 
 ## Development
 

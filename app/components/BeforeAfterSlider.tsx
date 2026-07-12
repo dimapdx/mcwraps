@@ -10,7 +10,7 @@ export function BeforeAfterSlider() {
     <div className="rounded-lg border border-white/10 bg-white/[0.04] p-3 shadow-premium">
       <div className="relative aspect-[16/9] overflow-hidden rounded-md">
         <Image
-          src="/images/before-after-wrap.png"
+          src="./images/before-after-wrap.png"
           alt="Vehicle before wrap transformation"
           fill
           sizes="100vw"
@@ -22,7 +22,7 @@ export function BeforeAfterSlider() {
         >
           <div className="relative h-full" style={{ width: `${10000 / position}%` }}>
             <Image
-              src="/images/before-after-wrap.png"
+              src="./images/before-after-wrap.png"
               alt="Vehicle after wrap transformation"
               fill
               sizes="100vw"

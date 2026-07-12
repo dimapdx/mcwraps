@@ -20,7 +20,10 @@ const serviceLayoutClasses = [
 export default function Home() {
   return (
     <main>
-      <section className="relative min-h-[75svh] max-h-[75svh] overflow-hidden bg-[image:url('/images/hero-hawthorne-wrap.png')] bg-cover bg-no-repeat [background-position:60%_50%] md:min-h-[100svh] md:max-h-none md:bg-center">
+      <section
+        className="relative min-h-[75svh] max-h-[75svh] overflow-hidden bg-cover bg-no-repeat [background-position:60%_50%] md:min-h-[100svh] md:max-h-none md:bg-center"
+        style={{ backgroundImage: "url('./images/hero-hawthorne-wrap.png')" }}
+      >
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,9,12,0.96),rgba(7,9,12,0.66),rgba(7,9,12,0.2)),linear-gradient(0deg,rgba(7,9,12,1),rgba(7,9,12,0.08)_45%,rgba(7,9,12,0.28))]" />
         <div className="relative z-10 flex min-h-[75svh] max-h-[75svh] flex-col md:min-h-[100svh] md:max-h-none">
           <header className="container flex items-center justify-between py-5">

@@ -37,27 +37,21 @@ export function QuoteForm() {
       details: String(formData.get("details") || "")
     };
 
-    setStatus("submitting");
-    setMessage("");
+    const subject = `Quote Request: ${payload.year} ${payload.carMake} ${payload.carModel}`;
+    const body = [
+      `Name: ${payload.name}`,
+      `Phone: ${payload.phone}`,
+      `Email: ${payload.email || "Not provided"}`,
+      `Vehicle: ${payload.year} ${payload.carMake} ${payload.carModel}`,
+      `Requested Services: ${payload.services.join(", ")}`,
+      "",
+      "Details:",
+      payload.details || "No details provided"
+    ].join("\n");
 
-    const response = await fetch("/api/quote", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload)
-    });
-
-    const result = (await response.json()) as { message?: string };
-
-    if (!response.ok) {
-      setStatus("error");
-      setMessage(result.message || "Please check the form and try again.");
-      return;
-    }
-
-    form.reset();
-    setSelectedServices([]);
+    window.location.href = `mailto:mcwrapspdx@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     setStatus("success");
-    setMessage("Quote request sent. Dmitry will follow up with you soon.");
+    setMessage("Your email app should open with your quote request ready to send.");
   }
 
   function toggleService(service: string) {
@@ -119,8 +113,8 @@ export function QuoteForm() {
         <textarea name="details" rows={5} placeholder="Tell us about the finish, timeline, vehicle condition, or commercial fleet needs." />
       </label>
 
-      <button className="button-primary w-full" disabled={status === "submitting"}>
-        {status === "submitting" ? "Sending..." : "Request a Quote"}
+      <button className="button-primary w-full">
+        Request a Quote
       </button>
 
       {message ? (
