@@ -63,31 +63,31 @@ export function QuoteForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-6 rounded-lg border border-white/10 bg-white/[0.055] p-5 shadow-premium backdrop-blur md:p-8">
+    <form data-netlify="true" name="quote" className="space-y-6 rounded-lg border border-white/10 bg-white/[0.055] p-5 shadow-premium backdrop-blur md:p-8">
       <div className="grid gap-4 md:grid-cols-2">
         <label className="field">
           <span>Name *</span>
-          <input name="name" required autoComplete="name" />
+          <input name="name" required minLength={2} maxLength={50} autoComplete="name" />
         </label>
         <label className="field">
           <span>Phone Number *</span>
-          <input name="phone" type="tel" required autoComplete="tel" />
+          <input name="phone" type="tel" inputMode="tel" required autoComplete="tel" />
         </label>
         <label className="field">
           <span>Email</span>
-          <input name="email" type="email" autoComplete="email" />
+          <input name="email" type="email" inputMode="email" autoComplete="email" />
         </label>
         <label className="field">
-          <span>Year *</span>
-          <input name="year" required inputMode="numeric" pattern="[0-9]{4}" placeholder="2024" />
+          <span>Year</span>
+          <input name="year" inputMode="numeric" pattern="[0-9]{4}" />
         </label>
         <label className="field">
-          <span>Car Make *</span>
-          <input name="carMake" required placeholder="Porsche, Tesla, BMW..." />
+          <span>Car Make</span>
+          <input name="make" placeholder="Porsche, Tesla, BMW..." />
         </label>
         <label className="field">
-          <span>Car Model *</span>
-          <input name="carModel" required placeholder="911, Model S, M4..." />
+          <span>Car Model</span>
+          <input name="model" placeholder="911, Model S, M4..." />
         </label>
       </div>
 
@@ -98,6 +98,7 @@ export function QuoteForm() {
             <label key={service.title} className="flex cursor-pointer items-center gap-3 rounded-md border border-white/10 bg-ink/40 px-3 py-3 text-sm text-platinum transition hover:border-signal/50">
               <input
                 type="checkbox"
+                name="services"
                 checked={selectedServices.includes(service.title)}
                 onChange={() => toggleService(service.title)}
                 className="h-4 w-4 accent-signal"
