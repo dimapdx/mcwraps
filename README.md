@@ -2,7 +2,7 @@
 
 Premium production website for Magic City Wraps, a luxury automotive customization studio in Portland, Oregon.
 
-Built with Next.js 15, TypeScript, Tailwind CSS, and Framer Motion.
+Built with Next.js 15, TypeScript, and Tailwind CSS.
 
 Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
 
@@ -13,7 +13,7 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
   app/
     components/
       BeforeAfterSlider.tsx
-      MotionSection.tsx
+      Section.tsx
       PortfolioGallery.tsx
       QuoteForm.tsx
     lib/site-data.ts

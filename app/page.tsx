@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { BeforeAfterSlider } from "./components/BeforeAfterSlider";
-import { MotionSection } from "./components/MotionSection";
+import { Section } from "./components/Section";
 import { PortfolioGallery } from "./components/PortfolioGallery";
 import { QuoteForm } from "./components/QuoteForm";
 import { business, proofPoints, services } from "./lib/site-data";
@@ -61,7 +61,7 @@ export default function Home() {
         </div>
       </section>
 
-      <MotionSection id="services" className="section">
+      <Section id="services" className="section">
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Services</p>
@@ -93,9 +93,9 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </MotionSection>
+      </Section>
 
-      <MotionSection id="portfolio" className="section bg-graphite/55">
+      <Section id="portfolio" className="section bg-graphite/55">
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Portfolio</p>
@@ -104,9 +104,9 @@ export default function Home() {
           </div>
           <PortfolioGallery />
         </div>
-      </MotionSection>
+      </Section>
 
-      <MotionSection className="section">
+      <Section className="section">
         <div className="container grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
           <div className="section-heading mb-0">
             <p className="eyebrow">Before / After</p>
@@ -117,9 +117,9 @@ export default function Home() {
           </div>
           <BeforeAfterSlider />
         </div>
-      </MotionSection>
+      </Section>
 
-      <MotionSection className="section bg-white/[0.03]">
+      <Section className="section bg-white/[0.03]">
         <div className="container">
           <div className="section-heading">
             <p className="eyebrow">Why Choose Us</p>
@@ -134,9 +134,9 @@ export default function Home() {
             ))}
           </div>
         </div>
-      </MotionSection>
+      </Section>
 
-      <MotionSection id="quote" className="section">
+      <Section id="quote" className="section">
         <div className="container grid gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
           <div className="section-heading mb-0">
             <p className="eyebrow">Request a Quote</p>
@@ -151,9 +151,9 @@ export default function Home() {
           </div>
           <QuoteForm />
         </div>
-      </MotionSection>
+      </Section>
 
-      <MotionSection id="contact" className="section bg-graphite/60">
+      <Section id="contact" className="section bg-graphite/60">
         <div className="container grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div>
             <p className="eyebrow">Contact</p>
@@ -183,7 +183,7 @@ export default function Home() {
             />
           </div>
         </div>
-      </MotionSection>
+      </Section>
     </main>
   );
 }
