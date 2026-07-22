@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://magiccitywraps.com"),
+  metadataBase: new URL("https://mcwrapspdx.com"),
   title: "Magic City Wraps | Premium Vehicle Wraps & PPF in Portland",
   description:
     "Luxury vehicle wraps, paint protection film, chrome delete, fleet graphics, and custom vinyl work in Portland, Oregon.",
