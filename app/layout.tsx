@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Magic City Wraps",
     description: "Premium Vehicle Wraps & Paint Protection in Portland, Oregon.",
-    url: "https://magiccitywraps.com",
+    url: "https://mcwrapspdx.com",
     siteName: "Magic City Wraps",
     images: [
       {
