@@ -1,8 +1,8 @@
-import Image from "next/image";
 import { BeforeAfterSlider } from "./components/BeforeAfterSlider";
 import { Section } from "./components/Section";
 import { PortfolioGallery } from "./components/PortfolioGallery";
 import { QuoteForm } from "./components/QuoteForm";
+import { ResponsiveImage } from "./components/ResponsiveImage";
 import { business, proofPoints, services } from "./lib/site-data";
 
 const serviceLayoutClasses = [
@@ -20,10 +20,16 @@ const serviceLayoutClasses = [
 export default function Home() {
   return (
     <main>
-      <section
-        className="relative min-h-[75svh] max-h-[75svh] overflow-hidden bg-cover bg-no-repeat [background-position:60%_50%] md:min-h-[100svh] md:max-h-none md:bg-center"
-        style={{ backgroundImage: "url('./images/hero-hawthorne-wrap.png')" }}
-      >
+      <section className="relative min-h-[75svh] max-h-[75svh] overflow-hidden bg-ink md:min-h-[100svh] md:max-h-none">
+        <ResponsiveImage
+          src="./images/hero-hawthorne-wrap.png"
+          widths={[640, 1280, 1672]}
+          sizes="100vw"
+          alt="Luxury vehicle with a premium wrap in Portland"
+          fetchPriority="high"
+          decoding="sync"
+          className="absolute inset-0 h-full w-full object-cover [object-position:60%_50%] md:object-center"
+        />
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,9,12,0.96),rgba(7,9,12,0.66),rgba(7,9,12,0.2)),linear-gradient(0deg,rgba(7,9,12,1),rgba(7,9,12,0.08)_45%,rgba(7,9,12,0.28))]" />
         <div className="relative z-10 flex min-h-[75svh] max-h-[75svh] flex-col md:min-h-[100svh] md:max-h-none">
           <header className="container flex items-center justify-between py-5">
@@ -74,12 +80,18 @@ export default function Home() {
           <div className="grid auto-rows-[minmax(330px,auto)] gap-4 lg:grid-cols-3">
             {services.map((service, index) => (
               <article key={service.title} className={`service-card group ${serviceLayoutClasses[index]}`}>
-                <Image
+                <ResponsiveImage
                   src={service.image}
                   alt={service.title}
-                  fill
-                  sizes="(min-width: 1024px) 33vw, 100vw"
-                  className="service-card-media"
+                  widths={[480, 768, 1080, 1448]}
+                  sizes={
+                    [0, 4, 7].includes(index)
+                      ? "(min-width: 1024px) 66vw, 100vw"
+                      : "(min-width: 1024px) 33vw, 100vw"
+                  }
+                  loading="lazy"
+                  decoding="async"
+                  className="service-card-media absolute inset-0 h-full w-full"
                 />
                 <div className="service-card-overlay" />
                 <div className="service-card-content">

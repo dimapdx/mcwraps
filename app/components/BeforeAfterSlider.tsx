@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { useState } from "react";
+import { ResponsiveImage } from "./ResponsiveImage";
 
 export function BeforeAfterSlider() {
   const [position, setPosition] = useState(58);
@@ -9,24 +9,28 @@ export function BeforeAfterSlider() {
   return (
     <div className="rounded-lg border border-white/10 bg-white/[0.04] p-3 shadow-premium">
       <div className="relative aspect-[16/9] overflow-hidden rounded-md">
-        <Image
+        <ResponsiveImage
           src="./images/before-after-wrap.png"
           alt="Vehicle before wrap transformation"
-          fill
-          sizes="100vw"
-          className="object-cover grayscale"
+          widths={[640, 960, 1280]}
+          sizes="(min-width: 1024px) 55vw, 100vw"
+          loading="lazy"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover grayscale"
         />
         <div
           className="absolute inset-y-0 left-0 overflow-hidden"
           style={{ width: `${position}%` }}
         >
           <div className="relative h-full" style={{ width: `${10000 / position}%` }}>
-            <Image
+            <ResponsiveImage
               src="./images/before-after-wrap.png"
               alt="Vehicle after wrap transformation"
-              fill
-              sizes="100vw"
-              className="object-cover"
+              widths={[640, 960, 1280]}
+              sizes="(min-width: 1024px) 55vw, 100vw"
+              loading="lazy"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover"
             />
           </div>
         </div>

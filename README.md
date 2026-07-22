@@ -22,6 +22,8 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
     page.tsx
   public/images/
     services/
+  scripts/
+    generate-responsive-images.mjs
   package.json
   package-lock.json
   tailwind.config.ts
@@ -36,6 +38,7 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
 
 - Cinematic hero with 75% viewport height on mobile and full-screen height on larger viewports.
 - Image-rich premium service cards with cinematic overlays.
+- Responsive WebP image variants served with `srcset`/`sizes`, plus PNG fallbacks for browsers without WebP support.
 - Filterable portfolio gallery.
 - Interactive before/after comparison slider.
 - Quote request form with required-field validation.
@@ -71,3 +74,4 @@ Open `http://localhost:3000`.
 - Keep reusable sections/components in `app/components/`.
 - Keep global reusable CSS patterns in `app/globals.css`.
 - Update this README when the structure, pages, styling organization, JavaScript/API behavior, or preview instructions change.
+- Run `node scripts/generate-responsive-images.mjs` after replacing an original PNG in `public/images/` to refresh its responsive WebP variants.

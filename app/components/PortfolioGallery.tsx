@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { portfolioFilters, portfolioItems } from "../lib/site-data";
 import { useMemo, useState } from "react";
+import { ResponsiveImage } from "./ResponsiveImage";
 
 export function PortfolioGallery() {
   const [activeFilter, setActiveFilter] = useState("All");
@@ -40,12 +40,14 @@ export function PortfolioGallery() {
             className="group overflow-hidden rounded-lg border border-white/10 bg-white/[0.04] shadow-premium"
           >
             <div className="relative aspect-[4/3] overflow-hidden">
-              <Image
+              <ResponsiveImage
                 src={item.image}
                 alt={item.title}
-                fill
+                widths={[480, 768, 1080]}
                 sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
-                className="object-cover transition duration-700 group-hover:scale-105"
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover transition duration-700 group-hover:scale-105"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
             </div>
