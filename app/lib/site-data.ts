@@ -8,7 +8,7 @@ export const business = {
   email: "mcwrapspdx@gmail.com",
   emailHref: "mailto:mcwrapspdx@gmail.com",
   contact: "Dmitry",
-  instagramHref: "https://www.instagram.com/"
+  instagramHref: "https://www.instagram.com/mcwrapspdx/"
 };
 
 export const services = [
