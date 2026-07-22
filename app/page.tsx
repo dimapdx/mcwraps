@@ -45,7 +45,7 @@ export default function Home() {
               <a href="#quote">Quote</a>
               <a href="#contact">Contact</a>
             </nav>
-            <a href={business.phoneHref} className="button-ghost">Call Now • (305) 318-8302</a>
+            <a href={business.phoneHref} className="button-ghost"><span className="hidden md:inline">Call Now •&nbsp;</span>(305) 318-8302</a>
           </header>
 
           <div className="container flex flex-1 items-center pb-10 pt-8 md:pb-24 md:pt-20">
