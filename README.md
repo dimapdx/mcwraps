@@ -21,6 +21,7 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
     layout.tsx
     page.tsx
   public/images/
+    mcwraps-logo.svg
     services/
   scripts/
     generate-responsive-images.mjs
@@ -40,10 +41,10 @@ Current local project root: `/Users/alexeyovchinkin/Projects/MAGIC_CITY_WRAPS`.
 - Image-rich premium service cards with cinematic overlays.
 - Responsive WebP image variants served with `srcset`/`sizes`, plus PNG fallbacks for browsers without WebP support.
 - Filterable portfolio gallery.
-- Interactive before/after comparison slider.
 - Quote request form with required-field validation.
 - Contact section with Google Maps embed, click-to-call, email, and Instagram placeholder.
 - SEO metadata in `app/layout.tsx`.
+- Vector Magic City Wraps logo in the hero navigation.
 
 ## Static Deployment
 

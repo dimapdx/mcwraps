@@ -21,10 +21,10 @@ export const metadata: Metadata = {
     siteName: "Magic City Wraps",
     images: [
       {
-        url: "/images/hero-hawthorne-wrap.png",
-        width: 1600,
-        height: 900,
-        alt: "Luxury car split between white paint and sunset rainbow vinyl wrap with Portland Hawthorne Bridge"
+        url: "/images/og-business-info.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Magic City Wraps services and contact information"
       }
     ],
     locale: "en_US",

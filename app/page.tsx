@@ -1,4 +1,3 @@
-import { BeforeAfterSlider } from "./components/BeforeAfterSlider";
 import { Section } from "./components/Section";
 import { PortfolioGallery } from "./components/PortfolioGallery";
 import { QuoteForm } from "./components/QuoteForm";
@@ -33,8 +32,12 @@ export default function Home() {
         <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,9,12,0.96),rgba(7,9,12,0.66),rgba(7,9,12,0.2)),linear-gradient(0deg,rgba(7,9,12,1),rgba(7,9,12,0.08)_45%,rgba(7,9,12,0.28))]" />
         <div className="relative z-10 flex min-h-[75svh] max-h-[75svh] flex-col md:min-h-[100svh] md:max-h-none">
           <header className="container flex items-center justify-between py-5">
-            <a href="#" className="font-display text-lg font-semibold tracking-[0.24em] text-white">
-              MCW
+            <a href="#" className="block w-32 sm:w-40" aria-label="Magic City Wraps home">
+              <img
+                src="./images/mcwraps-logo.svg"
+                alt="Magic City Wraps"
+                className="block h-auto w-full"
+              />
             </a>
             <nav className="hidden items-center gap-8 text-sm text-steel md:flex">
               <a href="#services">Services</a>
@@ -115,19 +118,6 @@ export default function Home() {
             <p>Filter by finish type and explore the level of polish expected from a premium Portland wrap studio.</p>
           </div>
           <PortfolioGallery />
-        </div>
-      </Section>
-
-      <Section className="section">
-        <div className="container grid gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:items-center">
-          <div className="section-heading mb-0">
-            <p className="eyebrow">Before / After</p>
-            <h2>A premium finish should feel obvious before anyone asks what changed.</h2>
-            <p>
-              Use the slider to compare the restrained stock look with a satin wrapped finish. The goal is transformation without losing the vehicle's original presence.
-            </p>
-          </div>
-          <BeforeAfterSlider />
         </div>
       </Section>
 
